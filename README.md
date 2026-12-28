@@ -2,9 +2,10 @@
 I'm Gabriel
 
 ## What i'm doing? 
-- Co-Founder & CTO at [@Ingala](https://www.ingala.io/)
+- Leading AI Enablement team at [Nave Negocios](https://navenegocios.ar/home)
+- Ex Co-Founder & CTO at [@Ingala](https://www.ingala.io/)
 - Founder at [@Amplix](https://www.amplix.me/)
-- Helping vibe-coders and junior devs at [Make no mistakes](https://www.makenomistakes.com/)
+- Helping vibe-coders and junior devs at [Make Zero mistakes](https://www.makezeromistakes.com/)
 
 ## Skills
 - 👨‍💻 TypeScript, JavaScript, Golang, Rust
